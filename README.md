@@ -1,5 +1,7 @@
 # Minhas Despesas · Flutter
 
+> O desenvolvimento do Web e do App está reunido no [repositório Minhas Despesas](https://github.com/Fernando-Almeida582/minhas-despesas). A versão Flutter fica na pasta [mobile/](https://github.com/Fernando-Almeida582/minhas-despesas/tree/main/mobile).
+
 Aplicativo Flutter para Android e iOS que organiza despesas por mês. Permite cadastrar, editar e excluir gastos, acompanhar o total mensal e entrar com Google ou e-mail e senha.
 
 ## Integração com a versão Web
